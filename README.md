@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./github-header-image.png" alt="Header" />
+  <img src="./Dharma Situmorang_ Kode dan Makna.png" alt="Header" />
   <!-- <img src="https://user-images.githubusercontent.com/57518427/217164422-9ee3c2d0-f675-4f13-a63a-7bb7a9e7cb8a.gif" alt="my banner" /> --> <br><br>
 </p>
 
